@@ -1,0 +1,6 @@
+Depois da BIOS ou UEFI selecionar o disco de boot, o bootloader(em linux é o GNU GRUB - Grand Unified Bootloader) é um pequeno programa responsável por **iniciar os SO**
+ 
+|   |   |
+|---|---|
+|**Funções do bootloader**|- **localizar e carregar** o kernel do linux<br>    - procura o ficheiro do **kernel e initramfs (ramdisk)**/ carrega os ficheiros na memória e passa o controlo para o kernel<br>- **permitir escolher SO** ex:(sistemas dual boot), o GRUB apresenta o menu de escolha<br>- **acesso a modos de recuperação**<br>    - modo de recuperação linux(com permissões root), memtest ou outras tools de diagonóstico|
+|**Ficheiros importantes**|**/boot/grub/grub.cfg**<br><br>- ficheiro de **cfg do GRUB**, contém os **menus, entradas de boot, caminhos para Kernel**, opções de recuperação, etc<br>- **não** deve ser editado **manualmente**<br><br>  <br><br>**/etc/default/grub**<br><br>- ficheiro de **cfg do user**<br>- define sistema padrão a arrancar(GRUB_DEFAULT)<br>- tempo do menu(GRUB_TIMEOUT)<br>- parâmetros do Kernel(GRUB_CMDLINE_LINUX_DEFAULT)<br>- sempre que alterar o ficheiro, devemos regenerar o GRUB com o comando **sudo update-grub**<br><br>  <br><br>**cat /etc/default/grub**  <br>output:<br><br>![Exported image](Exported%20image%2020260318233653-0.png)|

@@ -1,0 +1,1 @@
+- ferramenta que automiza a instalação, atualização, configuração e remoção de software ![Exported image](Exported%20image%2020260318233535-0.png) ![Exported image](Exported%20image%2020260318233537-1.png)

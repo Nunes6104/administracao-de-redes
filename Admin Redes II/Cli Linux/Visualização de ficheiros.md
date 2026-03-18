@@ -1,0 +1,4 @@
+- command **cat (concatenate)** concatenar o conteúdo de ficheiros e mostrar
+- command **less** mostrar o conteúdo de um ficheiro permitido scroll
+- command **head** mostrar as 10 primeiras linhas do conteúdo de um ficheiro
+- command **tail** mostrar as 10 últimas linhas do conteúdo de um ficheiro

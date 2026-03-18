@@ -1,0 +1,8 @@
+- **prioridade determina o tempo de CPU** que este pode utilizar em relação a outos processos
+- SO modernos utilizam algoritmos de escalamento para determinar qual processo que deve ser executado e durante quanto tempo
+    - **Prioridade Alta -** processos com alta prioridade **mais tempo de CPU**, logo serão executados com mais frequência
+    - **Prioridade Baixa -** processos com baixa prioridade **menos tempo de CPU**, sendo executado quando processos de maior prioridade não estiverem em execução
+- prioridade controlada através do "**nice value**"
+    - **-20** para prioridade máxima
+    - **19** para prioridade mínima
+    - **0** valor padrão

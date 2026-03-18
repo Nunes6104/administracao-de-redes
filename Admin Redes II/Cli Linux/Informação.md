@@ -1,0 +1,6 @@
+- command **man (manual)** mostra o manual dos commands
+- command **history** mostrar o histórico de commands usados na atual sessão terminal
+- command **clear** limpar o terminal
+- command **type** exibe localização de comandos no sistema de arquivos e o tipo
+- command **which** exibe a localização de comandos no sistema
+- command **bash** designação de um ficheiro oculto

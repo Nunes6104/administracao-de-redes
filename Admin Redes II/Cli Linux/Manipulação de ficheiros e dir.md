@@ -1,0 +1,7 @@
+- command **mkdir (make directory)** criar novos **dir**
+- command **touch** cria ficheiro vazio
+- command **cp** fazer cópia de ficheiro
+- command **mv** mover ou alterar o nome do ficheiro
+- command **rm** para apagar ficheiro
+- command **rmdir** usado para remover um **dir desde que esteja vazio**
+- command **rm -r** usado para apagar todo o dir e ficheiros nele
