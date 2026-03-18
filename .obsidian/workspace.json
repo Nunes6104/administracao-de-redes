@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "2c6cfa502f25fde4",
+        "id": "bc695dd21b31e8cf",
         "type": "tabs",
         "children": [
           {
-            "id": "41ade94b089957eb",
+            "id": "6e66a678aa07ac3b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Admin Redes II/Agendamento de Tarefas e Automação/Cron.md",
+                "file": "Windows-Server/Workgroups Vs Domínios.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Cron"
+              "title": "Workgroups Vs Domínios"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Admin Redes II/Agendamento de Tarefas e Automação/Cron.md",
+                "file": "Windows-Server/Workgroups Vs Domínios.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Cron"
+              "title": "Backlinks for Workgroups Vs Domínios"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Admin Redes II/Agendamento de Tarefas e Automação/Cron.md",
+                "file": "Windows-Server/Workgroups Vs Domínios.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Cron"
+              "title": "Outgoing links from Workgroups Vs Domínios"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Admin Redes II/Agendamento de Tarefas e Automação/Cron.md",
+                "file": "Windows-Server/Workgroups Vs Domínios.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Cron"
+              "title": "Outline of Workgroups Vs Domínios"
             }
           },
           {
@@ -195,53 +195,53 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "41ade94b089957eb",
+  "active": "3ec7881a0396fde2",
   "lastOpenFiles": [
-    "Admin Redes II/Agendamento de Tarefas e Automação/Automação com Systemd timers.md",
-    "Admin Redes II/Agendamento de Tarefas e Automação/Agendamento de Tarefas e Automação.md",
-    "Admin Redes II/Gestão de Partições/Fdisk.md",
-    "Exported image 20260318233915-0.png",
-    "Admin Redes II/Gestão de Partições/Gestão de Partições.md",
-    "Exported image 20260318233912-0.png",
-    "Admin Redes II/Gestão de Partições",
-    "Admin Redes II/Gestão de Volumes/Partição.md",
-    "Exported image 20260318233910-0.png",
-    "Admin Redes II/Gestão de Volumes/Gestão de Volumes.md",
-    "Exported image 20260318233907-0.png",
-    "Admin Redes II/Gestão de Volumes",
-    "Exported image 20260318233901-3.png",
-    "Exported image 20260318233859-2.png",
-    "Exported image 20260318233857-1.png",
-    "Exported image 20260318233856-0.png",
-    "Admin Redes II/Agendamento de Tarefas e Automação/Tarefa Única AT.md",
-    "Exported image 20260318233853-0.png",
-    "Admin Redes II/Agendamento de Tarefas e Automação/Cron.md",
-    "Exported image 20260318233850-1.png",
-    "Admin Redes II/Agendamento de Tarefas e Automação",
-    "Admin Redes II/Permissões especiais chmod/Gerir Owner.md",
-    "Admin Redes II/Permissões especiais chmod/Sticky Bit.md",
-    "Admin Redes II/Permissões especiais chmod/SGID (Set Group ID).md",
-    "Admin Redes II/Permissões especiais chmod/SUID (Set User ID).md",
-    "Admin Redes II/Permissões especiais chmod/Permissões especiais chmod.md",
-    "Admin Redes II/Permissões especiais chmod",
-    "Admin Redes II/Gestão de permissões/Inode.md",
-    "Admin Redes II/Gestão de permissões/Read-Write-Execute.md",
-    "Admin Redes II/Gestão de permissões/Gestão de permissões.md",
-    "Admin Redes II/Gestão de permissões",
-    "Admin Redes II/Gestão de utilizadores/command group.md",
-    "Admin Redes II/Gestão de utilizadores/command users.md",
-    "Admin Redes II/Gestão de utilizadores/Gestão de utilizadores.md",
-    "Admin Redes II/Gestão de utilizadores",
-    "Admin Redes II/Monitorização de sistema/Monit Processos.md",
-    "Admin Redes II/Monitorização de sistema/Monit Disco-Rede.md",
-    "Admin Redes II/Monitorização de sistema/Monit CPU-Memória.md",
-    "Admin Redes II/Monitorização de sistema/Monitorização de sistema.md",
-    "Admin Redes II/Monitorização de sistema",
-    "Admin Redes II/Gestão de serviços/Iniciar Serviços.md",
-    "Admin Redes II/Gestão de serviços/Gestão de serviços.md",
-    "Admin Redes II/Gestão de serviços",
-    "Admin Redes II/Gestão processos terminal/command nice e renice.md",
-    "Admin Redes II/Gestão processos terminal",
-    "Admin Redes II/Processos"
+    "c/2º Segundo Semestre/Admin Redes II/Projeto Final.md",
+    "Exported image 20260318235041-4.png",
+    "Exported image 20260318235040-3.png",
+    "Exported image 20260318235036-2.png",
+    "Exported image 20260318235034-1.png",
+    "Exported image 20260318235032-0.png",
+    "AppArmor/Comandos.md",
+    "Exported image 20260318235029-7.png",
+    "Exported image 20260318235028-6.png",
+    "Exported image 20260318235027-5.png",
+    "Exported image 20260318235026-4.png",
+    "Exported image 20260318235021-3.png",
+    "AppArmor/Perfil AppArmor.md",
+    "AppArmor/Modos AppArmor.md",
+    "AppArmor/AppArmor.md",
+    "AppArmor",
+    "SE Linux/Comandos.md",
+    "SE Linux/Modos SE.md",
+    "SE Linux/SE Linux.md",
+    "SE Linux",
+    "Gestão de Partições 1/Sistemas de ficheiros.md",
+    "Gestão de Partições 1/LVM.md",
+    "Gestão de Partições 1/Fstab.md",
+    "Gestão de Partições 1/Mkfs.md",
+    "Gestão de Partições 1/Parted.md",
+    "Gestão de Partições 1",
+    "c/2º Segundo Semestre/Admin Redes II",
+    "c/2º Segundo Semestre",
+    "c",
+    "Windows-Server/Virtualização.md",
+    "Windows-Server/Trust Relationships.md",
+    "Windows-Server/Troubleshooting de Rede.md",
+    "Windows-Server/RODC - FSMO Roles.md",
+    "Windows-Server/IP- DHCP.md",
+    "Windows-Server/Florestas, Árvores e Domínios.md",
+    "Windows-Server/DNS.md",
+    "Windows-Server/Workgroups Vs Domínios.md",
+    "Administração de Redes I/Possiveis.md",
+    "Agendamento de Tarefas e Automação/Cron.md",
+    "Agendamento de Tarefas e Automação/Automação com Systemd timers.md",
+    "Agendamento de Tarefas e Automação/Agendamento de Tarefas e Automação.md",
+    "Gestão de Partições/Fdisk.md",
+    "Gestão de Partições",
+    "Gestão de Volumes",
+    "Agendamento de Tarefas e Automação",
+    "Permissões especiais chmod"
   ]
 }
